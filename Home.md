@@ -1,1 +1,1 @@
-Welcome to the codex wiki!
+Добро пожаловать на домашнюю страницу Wiki проекта CodeX.
